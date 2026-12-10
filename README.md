@@ -1,6 +1,6 @@
-# Machine Learning
+# Supervised Machine Learning: Regression and Classification
 
-My worked notebooks from the Machine Learning Specialization (DeepLearning.AI / Stanford), annotated with my own notes. Each folder is a course section and the notebooks are numbered in lesson order.
+My worked notebooks from *Supervised Machine Learning: Regression and Classification*, the first course of the Machine Learning Specialization (DeepLearning.AI / Stanford), annotated with my own notes. Each folder is a course section and the notebooks are numbered in lesson order.
 
 ## Contents
 
