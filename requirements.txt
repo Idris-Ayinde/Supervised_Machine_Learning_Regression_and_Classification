@@ -1,3 +1,5 @@
-gensim
+numpy
 matplotlib
-scikit-learn
+ipywidgets
+ipympl
+jupyterlab

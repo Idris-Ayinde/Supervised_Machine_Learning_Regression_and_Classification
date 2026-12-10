@@ -4,15 +4,14 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Personal study notebooks for the (Coursera/DeepLearning.AI) Machine Learning Specialization. It lives inside a larger git repo rooted one level up (`../`, "Notes and experiments from what I'm currently learning about machine learning"), which also holds a GloVe embeddings script, `requirements.txt` and `.gitignore`. There is no build, lint, or test setup: the work is Jupyter notebooks run cell by cell.
+Personal study notebooks for the (Coursera/DeepLearning.AI) Machine Learning Specialization, published as the public GitHub repo `Idris-Ayinde/machine-learning`. There is no build, lint, or test setup: the work is Jupyter notebooks run cell by cell.
 
 Folders are numbered by course week/topic (`1_Introduction_to_machine_learning`, `2_Regression_with_multi_input_vars`, ...), and notebooks within them are numbered in lesson order (`1_linear_regression.ipynb`, `2_cost_function.ipynb`, ...). Follow that numbering when adding new material. Notebooks are the user's own annotated versions of the course labs: comments explain concepts in the user's words (occasionally in French), so preserve them when editing.
 
 ## Running
 
 ```bash
-pip install -r ../requirements.txt   # gensim, matplotlib, scikit-learn
-pip install numpy jupyter ipywidgets ipympl   # also needed by the notebooks, not listed in requirements.txt
+pip install -r requirements.txt
 jupyter lab
 ```
 
